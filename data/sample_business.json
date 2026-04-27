@@ -1,0 +1,79 @@
+{
+  "business_name": "TechFinds PH",
+  "owner_name": "Kuya Marlon",
+  "tagline": "Affordable tech, legit lang!",
+  "location": "Quezon City, Metro Manila",
+  "shipping": {
+    "metro_manila": "Same-day or next-day delivery via Lalamove (₱80–150)",
+    "provincial": "2–4 days via J&T or LBC (₱150–250)",
+    "cod_available": true,
+    "cod_areas": "Metro Manila and major Luzon cities only"
+  },
+  "payment_methods": ["GCash", "Maya", "BPI bank transfer", "COD"],
+  "return_policy": "7 days replacement for defective items, original packaging required",
+  "products": [
+    {
+      "id": "p001",
+      "name": "iPhone 13 128GB (Pre-loved, Battery 90%+)",
+      "price_php": 28500,
+      "stock": 3,
+      "condition": "Pre-loved, factory unlocked, complete charger and box",
+      "warranty": "7 days seller warranty"
+    },
+    {
+      "id": "p002",
+      "name": "Samsung Galaxy A55 5G 256GB (Brand New, Sealed)",
+      "price_php": 22990,
+      "stock": 8,
+      "condition": "Brand new, sealed, 1 year Samsung Philippines warranty",
+      "warranty": "1 year official Samsung PH"
+    },
+    {
+      "id": "p003",
+      "name": "Xiaomi Redmi Note 13 Pro 256GB",
+      "price_php": 14990,
+      "stock": 12,
+      "condition": "Brand new, sealed, official Xiaomi PH",
+      "warranty": "1 year Xiaomi PH"
+    },
+    {
+      "id": "p004",
+      "name": "Apple AirPods Pro 2 (USB-C, Authentic)",
+      "price_php": 12500,
+      "stock": 5,
+      "condition": "Brand new, sealed, Apple authorized",
+      "warranty": "1 year Apple PH"
+    },
+    {
+      "id": "p005",
+      "name": "Anker PowerBank 20000mAh PD 65W",
+      "price_php": 2890,
+      "stock": 20,
+      "condition": "Brand new, original Anker",
+      "warranty": "18 months Anker"
+    },
+    {
+      "id": "p006",
+      "name": "JBL Tune 510BT Wireless Headphones",
+      "price_php": 2490,
+      "stock": 15,
+      "condition": "Brand new, sealed",
+      "warranty": "1 year JBL"
+    },
+    {
+      "id": "p007",
+      "name": "USB-C to Lightning Cable 1m (MFi Certified)",
+      "price_php": 690,
+      "stock": 50,
+      "condition": "Brand new, MFi certified",
+      "warranty": "30 days"
+    }
+  ],
+  "common_faqs": [
+    "Pwede po bang COD?",
+    "Magkano ang shipping sa province?",
+    "May warranty po ba?",
+    "Authentic po ba?",
+    "Pwede po ba mag-meetup?"
+  ]
+}

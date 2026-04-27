@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ReplyPH — AI customer support for Filipino online sellers. Try the live demo." />
+  <title>ReplyPH — AI customer support for Filipino sellers</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">ReplyPH</div>
+    <span class="badge" aria-label="Live demo">🇵🇭 Live Demo</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Try ReplyPH for yourself</h1>
+      <p class="hero-sub">
+        Chat with TechFinds PH's AI like a real Filipino buyer would.
+        See all 3 layers of ReplyPH working in real time.
+      </p>
+
+      <div class="business-card" id="business-card">
+        <div class="bc-header">
+          <span class="bc-emoji" aria-hidden="true">🛒</span>
+          <strong id="bc-name">TechFinds PH</strong>
+        </div>
+        <div class="bc-meta">Owner: <span id="bc-owner">Kuya Marlon</span></div>
+        <div class="bc-meta">📍 <span id="bc-location">Quezon City</span></div>
+        <div class="bc-stock">Stock: <span id="bc-products">Loading…</span></div>
+      </div>
+    </section>
+
+    <section class="layer-section" aria-labelledby="layer-1-heading">
+      <h2 class="layer-heading" id="layer-1-heading">💬 Layer 1: Buyer Chat</h2>
+      <p class="layer-subtext">
+        This is what your buyers see. The AI knows your products, prices, and policies.
+      </p>
+
+      <div class="messenger" role="region" aria-label="Live chat with TechFinds PH">
+        <div class="messenger-header">
+          <div class="avatar" aria-hidden="true">TF</div>
+          <div class="messenger-meta">
+            <div class="messenger-name">TechFinds PH</div>
+            <div class="messenger-status">
+              <span class="dot" aria-hidden="true"></span> Active now
+            </div>
+          </div>
+        </div>
+
+        <div class="chat-area" id="chat-area" role="log" aria-live="polite" aria-label="Chat messages"></div>
+
+        <div class="suggested-pills" id="chat-pills" aria-label="Suggested questions">
+          <button class="pill" type="button">Magkano po yung iPhone 13?</button>
+          <button class="pill" type="button">May warranty po ba?</button>
+          <button class="pill" type="button">Pwede po ba COD sa province?</button>
+          <button class="pill" type="button">Authentic po ba?</button>
+        </div>
+
+        <form class="chat-input-row" id="chat-form" autocomplete="off">
+          <input
+            type="text"
+            id="chat-input"
+            placeholder="Type a message…"
+            maxlength="500"
+            aria-label="Type your message"
+            autocomplete="off"
+            required
+          />
+          <button type="submit" id="chat-send" aria-label="Send message">➤</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="layer-section" aria-labelledby="layer-2-heading">
+      <h2 class="layer-heading" id="layer-2-heading">📊 Layer 2: Daily Business Briefing</h2>
+      <p class="layer-subtext">
+        After 3+ buyer messages, the AI generates a morning briefing for the owner.
+      </p>
+
+      <button class="primary-btn" id="briefing-btn" type="button" disabled>
+        Generate today's briefing
+      </button>
+      <div id="briefing-output" aria-live="polite"></div>
+    </section>
+
+    <section class="layer-section" aria-labelledby="layer-3-heading">
+      <h2 class="layer-heading" id="layer-3-heading">🤖 Layer 3: Ask the AI Secretary</h2>
+      <p class="layer-subtext">
+        The owner can ask anything about their business in Tagalog. The AI answers from the day's data.
+      </p>
+
+      <form class="secretary-form" id="secretary-form" autocomplete="off">
+        <input
+          type="text"
+          id="secretary-input"
+          placeholder="e.g., Anong product pinaka-tinatanong?"
+          maxlength="300"
+          aria-label="Ask the AI secretary a question"
+          required
+        />
+        <button type="submit" class="primary-btn">Ask</button>
+      </form>
+
+      <div class="suggested-pills" aria-label="Suggested secretary questions">
+        <button class="pill" type="button" data-secretary>Anong product pinaka-tinatanong?</button>
+        <button class="pill" type="button" data-secretary>Ilan ang inquiries today?</button>
+        <button class="pill" type="button" data-secretary>May bumili ba?</button>
+      </div>
+
+      <div id="secretary-output" aria-live="polite"></div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <h2 id="cta-heading">Gusto niyo ito sa business niyo?</h2>
+      <p>5-day setup, complete done-for-you service. No technical skills needed.</p>
+      <a class="primary-btn cta-btn" href="#" rel="noopener">Message us on Facebook →</a>
+      <p class="footer-text">Built with ❤️ in the Philippines</p>
+    </section>
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
